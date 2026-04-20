@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service — ZeusPulse</title>
+<style>
+  :root {
+    --bg: #0A0A14; --accent-gold: #F7931E; --accent-yellow: #FFCD3C;
+    --text-primary: #F0ECE2; --text-secondary: #8888AA;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    background: #030305; color: var(--text-primary);
+    font-family: 'Manrope', -apple-system, system-ui, sans-serif;
+    line-height: 1.7; padding: 60px 24px;
+  }
+  .atmos {
+    position: fixed; inset: 0; z-index: 0; pointer-events: none;
+    background:
+      radial-gradient(circle at 70% 10%, rgba(255,107,53,0.1) 0%, transparent 50%),
+      radial-gradient(circle at 30% 80%, rgba(139,92,246,0.06) 0%, transparent 55%),
+      radial-gradient(circle at 30% 20%, #1A1A3A 0%, #12122A 40%, #0A0A14 80%, #050509 100%);
+  }
+  main { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; }
+  .back {
+    display: inline-flex; align-items: center; gap: 6px;
+    color: var(--text-secondary); text-decoration: none;
+    font-size: 13px; margin-bottom: 32px;
+  }
+  .back:hover { color: var(--accent-gold); }
+  h1 {
+    font-size: 36px; font-weight: 800; margin-bottom: 8px; letter-spacing: -0.5px;
+    background: linear-gradient(90deg, var(--accent-yellow), var(--accent-gold));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  }
+  .updated { color: var(--text-secondary); font-size: 13px; margin-bottom: 40px; }
+  h2 { font-size: 20px; margin: 36px 0 14px; font-weight: 800; color: var(--accent-yellow); }
+  p { margin-bottom: 14px; color: var(--text-primary); opacity: 0.9; font-size: 15px; }
+  ul { margin: 8px 0 14px 24px; }
+  li { margin-bottom: 8px; font-size: 15px; color: var(--text-primary); opacity: 0.9; }
+  a { color: var(--accent-gold); }
+  .lang-toggle { display: flex; gap: 12px; margin-bottom: 24px; }
+  .lang-btn {
+    padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 700;
+    text-decoration: none; background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1); color: var(--text-secondary);
+  }
+  .lang-btn.on {
+    background: linear-gradient(135deg, rgba(247,147,30,0.25), rgba(255,107,53,0.1));
+    border-color: var(--accent-gold); color: var(--accent-yellow);
+  }
+  .lang { display: none; }
+  .lang.on { display: block; }
+</style>
+</head>
+<body>
+  <div class="atmos"></div>
+  <main>
+    <a href="index.html" class="back">← Back to ZeusPulse</a>
+
+    <div class="lang-toggle">
+      <a href="#" class="lang-btn on" onclick="showLang('ru');return false;">Русский</a>
+      <a href="#" class="lang-btn" onclick="showLang('en');return false;">English</a>
+    </div>
+
+    <!-- RU -->
+    <div class="lang on" id="lang-ru">
+      <h1>Условия использования</h1>
+      <div class="updated">Действует с 21 апреля 2026 г.</div>
+
+      <p>Пожалуйста, внимательно прочитайте эти Условия перед использованием приложения ZeusPulse.
+      Устанавливая и используя приложение, вы соглашаетесь с этими Условиями.</p>
+
+      <h2>1. Что такое ZeusPulse</h2>
+
+      <p>ZeusPulse — это музыкальный плеер для Android, предоставляющий функции воспроизведения
+      локальных музыкальных файлов, эквалайзер, обработку звука (Spatial Audio, ViperFX), AI-сепарацию
+      стемов, синхронизированное караоке и интеграцию с внешними сервисами (например, SoundCloud).</p>
+
+      <p>Приложение разрабатывается частным разработчиком (Влад Зенов) и распространяется бесплатно
+      в beta-версии. В будущем отдельные функции могут стать частью платной подписки.</p>
+
+      <h2>2. Разрешённое использование</h2>
+
+      <p>Вы можете использовать приложение для:</p>
+      <ul>
+        <li>Прослушивания собственных музыкальных файлов</li>
+        <li>Прослушивания контента с подключённых вами сервисов (SoundCloud и подобные) в рамках условий этих сервисов</li>
+        <li>Применения AI-функций (сепарация стемов, караоке) к контенту, на использование которого у вас есть право</li>
+        <li>Личного некоммерческого использования</li>
+      </ul>
+
+      <h2>3. Запрещённые действия</h2>
+
+      <p>Вы обязуетесь не использовать приложение для:</p>
+      <ul>
+        <li>Нарушения авторских прав третьих лиц (в т.ч. использования пиратского контента)</li>
+        <li>Обхода территориальных, возрастных или подписочных ограничений, установленных правообладателями или сервисами (SoundCloud, лейблы и т.д.)</li>
+        <li>Реверс-инжиниринга закрытых компонентов приложения с целью коммерческого использования</li>
+        <li>Перепродажи, сублицензирования или распространения приложения без нашего разрешения</li>
+        <li>Коммерческого использования функций приложения (например, публичного воспроизведения в заведениях) без соответствующих лицензий на контент</li>
+      </ul>
+
+      <h2>4. Права на контент</h2>
+
+      <p><strong>Ваш контент:</strong> все музыкальные файлы, плейлисты и настройки, которые вы
+      импортируете в приложение, остаются в вашей собственности. Мы не претендуем на какие-либо
+      права на ваш контент.</p>
+
+      <p><strong>Сторонний контент:</strong> при использовании интеграций со сторонними сервисами
+      (например, SoundCloud) на вас распространяются условия использования этих сервисов. Мы не несём
+      ответственности за доступность, качество или легальность контента сторонних сервисов.</p>
+
+      <p><strong>Наш код:</strong> код приложения, дизайн, иконки, звуковые эффекты и другие
+      материалы приложения являются интеллектуальной собственностью автора. Использование без разрешения запрещено.</p>
+
+      <h2>5. AI-функции и производные произведения</h2>
+
+      <p>AI-сепарация стемов создаёт производные версии воспроизводимого трека (отдельные дорожки
+      вокала, барабанов и т.д.). Эти производные:</p>
+      <ul>
+        <li>Остаются в кеше вашего устройства и не экспортируются за пределы приложения</li>
+        <li>Предназначены <strong>только для личного использования</strong> в рамках ст. 1273 ГК РФ</li>
+        <li>Не могут быть использованы для создания коммерческих ремиксов, публичного исполнения или распространения без разрешения правообладателей</li>
+      </ul>
+
+      <h2>6. Отказ от гарантий</h2>
+
+      <p>Приложение предоставляется «как есть» без каких-либо явных или подразумеваемых гарантий.
+      Мы не гарантируем:</p>
+      <ul>
+        <li>Бесперебойной работы или отсутствия ошибок</li>
+        <li>Совместимости с любым устройством или версией Android</li>
+        <li>Результатов AI-обработки (качество сепарации зависит от самого трека)</li>
+        <li>Постоянной доступности интеграций со сторонними сервисами</li>
+      </ul>
+
+      <h2>7. Ограничение ответственности</h2>
+
+      <p>В максимальной степени, разрешённой законом, мы не несём ответственности за:</p>
+      <ul>
+        <li>Прямой или косвенный ущерб, связанный с использованием приложения</li>
+        <li>Потерю данных (рекомендуем регулярно делать резервные копии самостоятельно)</li>
+        <li>Действия третьих сервисов, с которыми приложение интегрируется</li>
+        <li>Юридические последствия нарушения вами условий этих Условий или условий сторонних сервисов</li>
+      </ul>
+
+      <h2>8. Прекращение</h2>
+
+      <p>Вы можете прекратить использование приложения в любой момент, удалив его с устройства.
+      Мы можем прекратить поддержку приложения или отдельных его функций с уведомлением в приложении
+      или на этом сайте.</p>
+
+      <h2>9. Применимое право</h2>
+
+      <p>Эти Условия регулируются законодательством Российской Федерации. Все споры подлежат
+      разрешению по месту жительства разработчика.</p>
+
+      <h2>10. Изменения Условий</h2>
+
+      <p>Мы можем обновлять эти Условия. Новая версия публикуется по этому адресу. При существенных
+      изменениях в приложении появится уведомление с просьбой ознакомиться и принять.</p>
+
+      <h2>11. Контакт</h2>
+
+      <p>По всем вопросам — пишите: <a href="mailto:vz.vladzenov@gmail.com">vz.vladzenov@gmail.com</a></p>
+    </div>
+
+    <!-- EN -->
+    <div class="lang" id="lang-en">
+      <h1>Terms of Service</h1>
+      <div class="updated">Effective April 21, 2026</div>
+
+      <p>Please read these Terms carefully before using the ZeusPulse application.
+      By installing and using the app, you agree to these Terms.</p>
+
+      <h2>1. What ZeusPulse is</h2>
+
+      <p>ZeusPulse is an Android music player offering local file playback, equalizer, audio processing
+      (Spatial Audio, ViperFX), AI stem separation, synced karaoke, and integration with external services
+      (e.g., SoundCloud).</p>
+
+      <p>The app is developed by an independent developer (Vlad Zenov) and distributed free of charge
+      during beta. Some features may later become part of a paid subscription.</p>
+
+      <h2>2. Permitted use</h2>
+
+      <p>You may use the app for:</p>
+      <ul>
+        <li>Listening to your own music files</li>
+        <li>Listening to content from services you've connected (SoundCloud, etc.), subject to those services' terms</li>
+        <li>Applying AI features (stem separation, karaoke) to content you have the right to use</li>
+        <li>Personal, non-commercial use</li>
+      </ul>
+
+      <h2>3. Prohibited actions</h2>
+
+      <p>You agree not to use the app to:</p>
+      <ul>
+        <li>Infringe third-party copyrights (including use of pirated content)</li>
+        <li>Circumvent territorial, age, or subscription restrictions imposed by rights holders or services (SoundCloud, labels, etc.)</li>
+        <li>Reverse-engineer the app's closed components for commercial use</li>
+        <li>Resell, sublicense, or distribute the app without our permission</li>
+        <li>Commercially exploit the app's features (e.g., public performance in venues) without proper content licenses</li>
+      </ul>
+
+      <h2>4. Content rights</h2>
+
+      <p><strong>Your content:</strong> all music files, playlists, and settings you import into the app
+      remain your property. We claim no rights to your content.</p>
+
+      <p><strong>Third-party content:</strong> when using integrations with third-party services
+      (e.g., SoundCloud), those services' terms apply to you. We are not responsible for availability,
+      quality, or legality of content on third-party services.</p>
+
+      <p><strong>Our code:</strong> the app's code, design, icons, sound effects, and other materials
+      are the developer's intellectual property. Unauthorized use is prohibited.</p>
+
+      <h2>5. AI features and derivative works</h2>
+
+      <p>AI stem separation creates derivative versions of the played track (separate vocals, drums, etc. tracks). These derivatives:</p>
+      <ul>
+        <li>Remain in your device's cache and are not exported outside the app</li>
+        <li>Are intended <strong>only for personal use</strong> under applicable fair-use provisions</li>
+        <li>Cannot be used to create commercial remixes, public performances, or distribution without rights holders' permission</li>
+      </ul>
+
+      <h2>6. Disclaimer of warranties</h2>
+
+      <p>The app is provided "as is" without warranties of any kind, express or implied. We do not guarantee:</p>
+      <ul>
+        <li>Uninterrupted or error-free operation</li>
+        <li>Compatibility with any specific device or Android version</li>
+        <li>AI processing results (separation quality depends on the source track)</li>
+        <li>Continuous availability of third-party service integrations</li>
+      </ul>
+
+      <h2>7. Limitation of liability</h2>
+
+      <p>To the maximum extent permitted by law, we are not liable for:</p>
+      <ul>
+        <li>Direct or indirect damages arising from use of the app</li>
+        <li>Data loss (we recommend you make backups regularly)</li>
+        <li>Actions of third-party services the app integrates with</li>
+        <li>Legal consequences of your violation of these Terms or third-party services' terms</li>
+      </ul>
+
+      <h2>8. Termination</h2>
+
+      <p>You may stop using the app at any time by uninstalling it. We may discontinue support of the app
+      or individual features with notice in the app or on this site.</p>
+
+      <h2>9. Governing law</h2>
+
+      <p>These Terms are governed by the laws of the Russian Federation. All disputes are to be
+      resolved in the developer's place of residence.</p>
+
+      <h2>10. Changes to Terms</h2>
+
+      <p>We may update these Terms. Updated version will be published at this URL. For substantial
+      changes, an in-app notification will ask you to review and accept.</p>
+
+      <h2>11. Contact</h2>
+
+      <p>For all questions — write to: <a href="mailto:vz.vladzenov@gmail.com">vz.vladzenov@gmail.com</a></p>
+    </div>
+  </main>
+
+  <script>
+    function showLang(lang) {
+      document.querySelectorAll('.lang').forEach(el => el.classList.remove('on'));
+      document.getElementById('lang-' + lang).classList.add('on');
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('on'));
+      event.target.classList.add('on');
+      window.scrollTo(0, 0);
+    }
+  </script>
+</body>
+</html>

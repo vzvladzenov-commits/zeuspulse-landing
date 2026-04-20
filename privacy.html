@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — ZeusPulse</title>
+<style>
+  :root {
+    --bg: #0A0A14; --accent-gold: #F7931E; --accent-yellow: #FFCD3C;
+    --text-primary: #F0ECE2; --text-secondary: #8888AA;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    background: #030305; color: var(--text-primary);
+    font-family: 'Manrope', -apple-system, system-ui, sans-serif;
+    line-height: 1.7; padding: 60px 24px;
+  }
+  .atmos {
+    position: fixed; inset: 0; z-index: 0; pointer-events: none;
+    background:
+      radial-gradient(circle at 70% 10%, rgba(255,107,53,0.1) 0%, transparent 50%),
+      radial-gradient(circle at 30% 80%, rgba(139,92,246,0.06) 0%, transparent 55%),
+      radial-gradient(circle at 30% 20%, #1A1A3A 0%, #12122A 40%, #0A0A14 80%, #050509 100%);
+  }
+  main { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; }
+  .back {
+    display: inline-flex; align-items: center; gap: 6px;
+    color: var(--text-secondary); text-decoration: none;
+    font-size: 13px; margin-bottom: 32px;
+  }
+  .back:hover { color: var(--accent-gold); }
+  h1 {
+    font-size: 36px; font-weight: 800; margin-bottom: 8px; letter-spacing: -0.5px;
+    background: linear-gradient(90deg, var(--accent-yellow), var(--accent-gold));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  }
+  .updated { color: var(--text-secondary); font-size: 13px; margin-bottom: 40px; }
+  h2 { font-size: 20px; margin: 36px 0 14px; font-weight: 800; color: var(--accent-yellow); }
+  p { margin-bottom: 14px; color: var(--text-primary); opacity: 0.9; font-size: 15px; }
+  ul { margin: 8px 0 14px 24px; }
+  li { margin-bottom: 8px; font-size: 15px; color: var(--text-primary); opacity: 0.9; }
+  a { color: var(--accent-gold); }
+  .lang-toggle { display: flex; gap: 12px; margin-bottom: 24px; }
+  .lang-btn {
+    padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 700;
+    text-decoration: none; background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1); color: var(--text-secondary);
+  }
+  .lang-btn.on {
+    background: linear-gradient(135deg, rgba(247,147,30,0.25), rgba(255,107,53,0.1));
+    border-color: var(--accent-gold); color: var(--accent-yellow);
+  }
+  .lang { display: none; }
+  .lang.on { display: block; }
+  hr { border: 0; height: 1px; background: rgba(255,255,255,0.08); margin: 40px 0; }
+</style>
+</head>
+<body>
+  <div class="atmos"></div>
+  <main>
+    <a href="index.html" class="back">← Back to ZeusPulse</a>
+
+    <div class="lang-toggle">
+      <a href="#" class="lang-btn on" onclick="showLang('ru');return false;">Русский</a>
+      <a href="#" class="lang-btn" onclick="showLang('en');return false;">English</a>
+    </div>
+
+    <!-- RU -->
+    <div class="lang on" id="lang-ru">
+      <h1>Политика конфиденциальности</h1>
+      <div class="updated">Действует с 21 апреля 2026 г.</div>
+
+      <p>ZeusPulse — это музыкальный плеер для Android, разрабатываемый Владом Зеновым
+      (далее — «мы», «нам», «наш»). Это приложение работает <strong>локально на вашем устройстве</strong> и
+      не передаёт ваши данные на наши серверы — у нас их попросту нет.</p>
+
+      <p>Эта Политика описывает, какие данные приложение обрабатывает, зачем, и ваши права.</p>
+
+      <h2>1. Какие данные мы обрабатываем</h2>
+
+      <p><strong>Данные, которые остаются на вашем устройстве:</strong></p>
+      <ul>
+        <li>Метаданные ваших музыкальных файлов (исполнитель, альбом, длительность, пути к файлам)</li>
+        <li>История прослушиваний, избранное, пользовательские плейлисты</li>
+        <li>Настройки приложения (EQ-пресеты, выбор темы, громкости и т.д.)</li>
+        <li>Кеш обложек альбомов и артистов</li>
+        <li>Результаты AI-обработки стемов (вокал/инструменты) — кешируются для повторного использования</li>
+        <li>OAuth-токены подключённых сервисов (SoundCloud и подобные) — если вы подключите свой аккаунт</li>
+      </ul>
+
+      <p>Все эти данные хранятся <strong>только в памяти вашего устройства</strong>. Мы не имеем
+      доступа к ним, не копируем их на серверы, не делаем бэкапов. Удаление приложения удаляет все данные.</p>
+
+      <p><strong>Данные, которые мы НЕ собираем:</strong></p>
+      <ul>
+        <li>Персональные данные (ФИО, адрес, дата рождения)</li>
+        <li>Геолокацию</li>
+        <li>Контакты, список приложений, SMS, календарь</li>
+        <li>Рекламные идентификаторы</li>
+        <li>Аналитику использования, телеметрию, крэш-репорты (в текущей версии; см. раздел 4)</li>
+      </ul>
+
+      <h2>2. Разрешения Android</h2>
+
+      <p>Приложение запрашивает минимально необходимые разрешения:</p>
+      <ul>
+        <li><strong>Доступ к медиафайлам</strong> (READ_MEDIA_AUDIO) — для сканирования вашей локальной музыкальной библиотеки</li>
+        <li><strong>Интернет</strong> — для загрузки обложек (LRCLIB, Deezer API для метаданных), получения текстов песен и стриминга с подключённых вами сервисов</li>
+        <li><strong>Воспроизведение в фоне</strong> (FOREGROUND_SERVICE, POST_NOTIFICATIONS) — для проигрывания при заблокированном экране и показа уведомления плеера</li>
+        <li><strong>Вибрация</strong> — для тактильной отдачи при тапах (можно отключить в настройках)</li>
+        <li><strong>Запрет сна при зарядке</strong> (WAKE_LOCK) — для непрерывной обработки AI-сепарации стемов</li>
+      </ul>
+
+      <h2>3. Сторонние сервисы</h2>
+
+      <p>Приложение обращается к следующим внешним API для расширения функциональности:</p>
+      <ul>
+        <li><strong>LRCLIB</strong> (lrclib.net) — бесплатный публичный API текстов песен с таймкодами.
+        Передаётся запрос с названием трека и исполнителем, ничего больше.</li>
+        <li><strong>Deezer API</strong> — для получения обложек альбомов и метаданных. Передаётся запрос поиска по названию.</li>
+        <li><strong>SoundCloud API</strong> (при подключённом аккаунте) — OAuth-запросы от вашего имени
+        для доступа к вашей библиотеке SoundCloud. Обрабатывается согласно
+        <a href="https://soundcloud.com/pages/privacy" target="_blank">Политике конфиденциальности SoundCloud</a>.</li>
+      </ul>
+
+      <p>Эти сервисы <strong>не получают ваши персональные данные</strong> — только поисковые запросы
+      (например, название артиста и трека).</p>
+
+      <h2>4. Телеметрия и аналитика</h2>
+
+      <p>В текущей версии приложения <strong>телеметрия и аналитика отсутствуют</strong>.</p>
+
+      <p>В будущих версиях может быть добавлен опциональный сбор анонимных crash-репортов
+      (через Firebase Crashlytics) для диагностики ошибок. Этот сбор всегда будет:</p>
+      <ul>
+        <li>Отключён по умолчанию</li>
+        <li>Включаться только по явному согласию пользователя</li>
+        <li>Содержать только технические данные (стек вызова, модель устройства, версия Android) — никаких данных о вашей музыке или действиях</li>
+      </ul>
+
+      <h2>5. Ваши права</h2>
+
+      <p>Поскольку все данные хранятся на вашем устройстве, вы в любой момент можете:</p>
+      <ul>
+        <li><strong>Просмотреть данные</strong> — через стандартный менеджер файлов Android (папка приложения)</li>
+        <li><strong>Удалить данные</strong> — через Настройки Android → Приложения → ZeusPulse → Очистить данные</li>
+        <li><strong>Отключить сторонние сервисы</strong> — в Настройках приложения → Музыкальные сервисы</li>
+        <li><strong>Полностью удалить всё</strong> — удалением приложения</li>
+      </ul>
+
+      <p>Мы не храним копий ваших данных, поэтому «запрос на удаление», направленный нам, технически
+      не требуется — удаление приложения удаляет всё.</p>
+
+      <h2>6. Дети и возрастные ограничения</h2>
+
+      <p>Приложение не предназначено для детей младше 13 лет. Мы сознательно не собираем данные от
+      пользователей младше этого возраста. Родители и опекуны, если обнаружили, что ребёнок использует
+      приложение — просто удалите его.</p>
+
+      <h2>7. Изменения этой Политики</h2>
+
+      <p>Если мы существенно изменим Политику (например, добавим телеметрию), новая версия будет
+      опубликована по этому адресу, а в приложении появится уведомление с просьбой ознакомиться и принять
+      изменения. Продолжение использования после обновления означает согласие.</p>
+
+      <h2>8. Контакт</h2>
+
+      <p>По любым вопросам о конфиденциальности пишите:
+      <a href="mailto:vz.vladzenov@gmail.com">vz.vladzenov@gmail.com</a></p>
+    </div>
+
+    <!-- EN -->
+    <div class="lang" id="lang-en">
+      <h1>Privacy Policy</h1>
+      <div class="updated">Effective April 21, 2026</div>
+
+      <p>ZeusPulse is an Android music player developed by Vlad Zenov (hereafter "we", "us", "our").
+      This app runs <strong>locally on your device</strong> and does not transmit your data to our servers —
+      we simply don't have any.</p>
+
+      <p>This Policy describes what data the app processes, why, and your rights.</p>
+
+      <h2>1. Data we process</h2>
+
+      <p><strong>Data that stays on your device:</strong></p>
+      <ul>
+        <li>Metadata of your music files (artist, album, duration, file paths)</li>
+        <li>Listening history, favorites, user playlists</li>
+        <li>App settings (EQ presets, theme, volume, etc.)</li>
+        <li>Cached album and artist covers</li>
+        <li>AI stem separation results (vocals/drums/bass/other) — cached for reuse</li>
+        <li>OAuth tokens of connected services (SoundCloud, etc.) if you link your account</li>
+      </ul>
+
+      <p>All of this data is stored <strong>only in your device's memory</strong>. We have no access to it,
+      don't copy it to servers, don't make backups. Uninstalling the app removes all data.</p>
+
+      <p><strong>Data we do NOT collect:</strong></p>
+      <ul>
+        <li>Personal information (name, address, date of birth)</li>
+        <li>Geolocation</li>
+        <li>Contacts, installed apps, SMS, calendar</li>
+        <li>Advertising identifiers</li>
+        <li>Usage analytics, telemetry, crash reports (in the current version; see section 4)</li>
+      </ul>
+
+      <h2>2. Android permissions</h2>
+
+      <p>The app requests the minimum permissions needed:</p>
+      <ul>
+        <li><strong>Media access</strong> (READ_MEDIA_AUDIO) — to scan your local music library</li>
+        <li><strong>Internet</strong> — to fetch covers (LRCLIB, Deezer API for metadata), lyrics, and to stream from services you've connected</li>
+        <li><strong>Background playback</strong> (FOREGROUND_SERVICE, POST_NOTIFICATIONS) — to play with screen locked and show the player notification</li>
+        <li><strong>Vibration</strong> — for haptic feedback on taps (can be disabled in settings)</li>
+        <li><strong>Wake lock while charging</strong> — for continuous AI stem separation processing</li>
+      </ul>
+
+      <h2>3. Third-party services</h2>
+
+      <p>The app calls the following external APIs for extended functionality:</p>
+      <ul>
+        <li><strong>LRCLIB</strong> (lrclib.net) — free public API for time-synced lyrics. We send the track title and artist, nothing else.</li>
+        <li><strong>Deezer API</strong> — to fetch album covers and metadata. We send a search query with title/artist.</li>
+        <li><strong>SoundCloud API</strong> (when account is connected) — OAuth requests on your behalf to access your SoundCloud library. Governed by
+        <a href="https://soundcloud.com/pages/privacy" target="_blank">SoundCloud's Privacy Policy</a>.</li>
+      </ul>
+
+      <p>These services <strong>do not receive your personal data</strong> — only search queries
+      (e.g., artist and track name).</p>
+
+      <h2>4. Telemetry and analytics</h2>
+
+      <p>The current version contains <strong>no telemetry or analytics</strong>.</p>
+
+      <p>Future versions may add optional anonymous crash reporting (via Firebase Crashlytics) for error
+      diagnostics. This will always be:</p>
+      <ul>
+        <li>Disabled by default</li>
+        <li>Enabled only with explicit user consent</li>
+        <li>Limited to technical data (stack trace, device model, Android version) — no data about your music or behavior</li>
+      </ul>
+
+      <h2>5. Your rights</h2>
+
+      <p>Since all data is stored on your device, you can at any time:</p>
+      <ul>
+        <li><strong>Inspect your data</strong> — via Android's standard file manager (app's directory)</li>
+        <li><strong>Delete your data</strong> — via Android Settings → Apps → ZeusPulse → Clear data</li>
+        <li><strong>Disconnect third-party services</strong> — in App Settings → Music services</li>
+        <li><strong>Delete everything</strong> — by uninstalling the app</li>
+      </ul>
+
+      <p>We don't hold copies of your data, so a "delete request" sent to us isn't technically needed —
+      uninstalling the app removes everything.</p>
+
+      <h2>6. Children and age restrictions</h2>
+
+      <p>The app is not intended for children under 13. We do not knowingly collect data from users below this age.
+      Parents and guardians who discover a child using the app — simply uninstall it.</p>
+
+      <h2>7. Changes to this Policy</h2>
+
+      <p>If we substantially change this Policy (e.g. add telemetry), the updated version will be published
+      at this URL, and an in-app notification will ask you to review and accept. Continued use after update
+      implies consent.</p>
+
+      <h2>8. Contact</h2>
+
+      <p>For any privacy-related questions, write to:
+      <a href="mailto:vz.vladzenov@gmail.com">vz.vladzenov@gmail.com</a></p>
+    </div>
+  </main>
+
+  <script>
+    function showLang(lang) {
+      document.querySelectorAll('.lang').forEach(el => el.classList.remove('on'));
+      document.getElementById('lang-' + lang).classList.add('on');
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('on'));
+      event.target.classList.add('on');
+      window.scrollTo(0, 0);
+    }
+  </script>
+</body>
+</html>
